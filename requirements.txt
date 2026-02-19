@@ -1,0 +1,11 @@
+scikit-learn
+scikit-image
+unzip
+joblib
+pandas
+matplotlib
+natsort
+streamlit
+protobuf==4.24.4
+natsort==8.4.0
+python 3.7.9
